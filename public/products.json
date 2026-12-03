@@ -1,0 +1,112 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Спортивні легінси",
+      "category": "Одяг",
+      "price": 950,
+      "stock": 12,
+      "description": "Еластичні легінси для тренувань.",
+      "image": "images/1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Спортивний топ",
+      "category": "Одяг",
+      "price": 650,
+      "stock": 15,
+      "description": "Зручний топ для фітнесу.",
+      "image": "images/2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Спортивна футболка",
+      "category": "Одяг",
+      "price": 550,
+      "stock": 20,
+      "description": "Легка футболка для активних занять.",
+      "image": "images/3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Бігові кросівки",
+      "category": "Взуття",
+      "price": 2800,
+      "stock": 8,
+      "description": "Легкі кросівки для бігу.",
+      "image": "images/4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Тренувальні кросівки",
+      "category": "Взуття",
+      "price": 2400,
+      "stock": 10,
+      "description": "Кросівки для занять у залі.",
+      "image": "images/5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Спортивні кеди",
+      "category": "Взуття",
+      "price": 1800,
+      "stock": 7,
+      "description": "Зручне спортивне взуття.",
+      "image": "images/6.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Гантелі 2 кг",
+      "category": "Інвентар",
+      "price": 750,
+      "stock": 16,
+      "description": "Гантелі для силових тренувань.",
+      "image": "images/7.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Фітнес-резинки",
+      "category": "Інвентар",
+      "price": 450,
+      "stock": 25,
+      "description": "Набір резинок різного опору.",
+      "image": "images/8.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Килимок для фітнесу",
+      "category": "Інвентар",
+      "price": 850,
+      "stock": 12,
+      "description": "Килимок для йоги та пілатесу.",
+      "image": "images/9.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Шейкер",
+      "category": "Аксесуари",
+      "price": 300,
+      "stock": 30,
+      "description": "Шейкер об'ємом 600 мл.",
+      "image": "images/10.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Спортивна сумка",
+      "category": "Аксесуари",
+      "price": 1200,
+      "stock": 9,
+      "description": "Містка сумка для тренувань.",
+      "image": "images/11.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Спортивні рукавички",
+      "category": "Аксесуари",
+      "price": 400,
+      "stock": 18,
+      "description": "Рукавички для силових вправ.",
+      "image": "images/12.jpg"
+    }
+  ]
+}
